@@ -2,15 +2,11 @@ import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
-
-// On Netlify deploy previews the site is served at the root of a standalone
-const baseUrl = '/whitecruiser-openebs/';
-
 const config: Config = {
-  title: 'OpenEBS Docs',
-  tagline: 'OpenEBS Docs: Information regarding the latest releases',
+  title: 'WhiteCruiser OpenEBS',
+  tagline: '',
   url: 'https://customers.whitestack.com',
-  baseUrl,
+  baseUrl: '/whitecruiser-openebs/',
   // Older 3.x versioned docs use absolute /docs/... paths from the 2.x site
   // which don't exist in the current site structure. These are archived content.
   // main/ and 4.6.x have no broken links (verified).
@@ -64,7 +60,8 @@ const config: Config = {
   presets: [
     [
       'classic',
-      {        docs: {
+      {
+        docs: {
           path: 'main',
           routeBasePath: '/',
           sidebarPath: './sidebars.ts',
@@ -153,7 +150,6 @@ const config: Config = {
     footer: {
       style: 'dark',
       links: [],
-      copyright: `Copyright © ${new Date().getFullYear()} Whitestack. All rights reserved`,
     },
     prism: {
       theme: prismThemes.github,

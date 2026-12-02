@@ -1,89 +1,141 @@
 /* OpenEBS Docs - Custom CSS for Docusaurus 3.10 */
 
-/* Nunito font for sidebar navigation */
-@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&display=swap');
-
-/* Lato */
+/* Plus Jakarta Sans (Regular) */
 @font-face {
-  font-family: 'Lato';
+  font-family: 'Plus Jakarta Sans';
   font-style: normal;
   font-weight: normal;
-  src: local(''),
-       url('../fonts/lato/lato-regular.woff') format('woff2'), /* Super Modern Browsers */
-       url('../fonts/lato/lato-regular.woff2') format('woff'), /* Modern Browsers */
+  src: url('../fonts/PlusJakartaSans-Regular.ttf') format('truetype');
 }
 
-/* Brand color palette */
+/* Host Grotesk (Regular) */
+@font-face {
+  font-family: 'Host Grotesk';
+  font-style: normal;
+  font-weight: normal;
+  src: url('../fonts/HostGrotesk-Regular.ttf') format('truetype');
+}
+
+/* ---------- Whitestack brand: navy bars, orange accent, neutral grays ---------- */
 :root {
-  --ifm-color-primary: #f26d00;
-  --ifm-color-primary-dark: #d96200;
-  --ifm-color-primary-darker: #cc5c00;
-  --ifm-color-primary-darkest: #a84b00;
-  --ifm-color-primary-light: #ff7a1a;
-  --ifm-color-primary-lighter: #ff8433;
-  --ifm-color-primary-lightest: #ff9d5c;
-
-  --ifm-font-family-base: 'Lato', system-ui, -apple-system, sans-serif;
+  --label-color: #d5d5d5ff;
+  --ifm-color-primary: #c2541a;
+  --ifm-color-primary-dark: #af4c17;
+  --ifm-color-primary-darker: #a54916;
+  --ifm-color-primary-darkest: #873b12;
+  --ifm-color-primary-light: #d35c1d;
+  --ifm-color-primary-lighter: #d9662a;
+  --ifm-color-primary-lightest: #e07f4c;
+  --ifm-font-family-base: 'Host Grotesk', system-ui, -apple-system, sans-serif;
+  --ifm-heading-font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   --ifm-code-font-size: 95%;
-  --ifm-navbar-height: 70px;
-  --doc-sidebar-width: 280px;
-
-  --color-blue-100: #edf6ff;
-  --color-blue-300: #aecee5;
-  --color-blue-400: #62a7bd;
-  --color-blue-500: #3b4473;
-  --color-blue-600: #223288;
-  --color-blue-700: #737daf;
-  --color-blue-800: #b8ddfe;
-
-  --ifm-menu-color: #3b4473;
-  --ifm-menu-color-active: #3b4473;
-  --ifm-footer-link-color: #3b4473;
-  --ifm-background-surface-color: #edf6ff;
-
-  --ifm-color-danger: rgba(251, 116, 120, 0.3);
-  --ifm-color-success: rgba(77, 191, 77, 0.3);
-  --ifm-color-info: rgba(135, 215, 242, 0.3);
-  --ifm-color-warning: rgba(255, 208, 77, 0.3);
-
-  --ifm-alert-border-radius: 0;
-  --ifm-alert-padding-vertical: 1.5rem;
-  --ifm-alert-padding-horizontal: 0.75rem;
-  --ifm-heading-margin-bottom: 2rem;
-  --ifm-pre-padding: 1rem;
-  --ifm-menu-link-padding-horizontal: 0.75rem;
-  --ifm-toc-padding-vertical: 0.3rem;
-  --ifm-toc-padding-horizontal: 0.3rem;
-  --ifm-spacing-horizontal: 1rem;
+  --ifm-navbar-background-color: #002263;
+  --ifm-navbar-link-color: #ffffff;
+  --ifm-navbar-link-hover-color: #ec7a3c;
+  --ifm-menu-color-active: #c2541a;
+  --ifm-menu-color-background-active: #f3f4f6;
+  --ifm-menu-color-background-hover: #f3f4f6;
+  --ifm-container-width-xl: 1600px;
+  --ifm-container-width: 1400px;
 }
 
 [data-theme='dark'] {
-  --ifm-color-primary: #ff8433;
-  --ifm-background-surface-color: #1e2a3a;
-  --ifm-menu-color: #b8ddfe;
-  --ifm-menu-color-active: #ffffff;
-  --ifm-footer-link-color: #b8ddfe;
+  --label-color: rgb(67, 67, 67);
+  --ifm-color-primary: #ec7a3c;
+  --ifm-color-primary-dark: #e9672a;
+  --ifm-color-primary-darker: #e85e1f;
+  --ifm-color-primary-darkest: #c44a12;
+  --ifm-color-primary-light: #f08d57;
+  --ifm-color-primary-lighter: #f29767;
+  --ifm-color-primary-lightest: #f6b891;
+  --ifm-menu-color-background-active: #1f2230;
+  --ifm-menu-color-background-hover: #1f2230;
 }
 
-/* Heading colors */
-
-/* Light mode */
-.markdown h1 {
-  color: #000000;
-  font-size: 2.5rem;
+/* Footer */
+footer.footer,
+[data-theme='dark'] footer.footer {
+  background-image: none;
+  background-color: #002263;
+  border-top: 0;
 }
 
-.markdown h2 {
-  color: #62a7bd;
-  font-size: 2rem;
-}
-
-/* Dark mode */
-[data-theme='dark'] .markdown h1 {
+.footer__title,
+.footer__copyright {
   color: #ffffff;
 }
 
+/* Navbar */
+.navbar .navbar__brand,
+.navbar .navbar__toggle,
+.navbar .clean-btn {
+  color: var(--ifm-navbar-link-color);
+}
+
+.navbar .navbar__brand:hover,
+.navbar .navbar__toggle:hover,
+.navbar .clean-btn:hover {
+  color: var(--ifm-navbar-link-hover-color);
+}
+
+body {
+  font-family: 'Host Grotesk', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+code {
+  font-family: sans-serif, monospace;
+}
+
+/* Neutral headings and orange links (no blue text) */
+.markdown h1 {
+  font-size: 2rem;
+}
+
+.markdown h2 {
+  font-size: 1.5rem;
+}
+
+.markdown h1,
+.markdown h2 {
+  color: var(--ifm-heading-color);
+}
+
+[data-theme='dark'] .markdown h1,
 [data-theme='dark'] .markdown h2 {
+  color: #ffffff;
+}
+
+.markdown a,
+.markdown .admonition a {
+  color: var(--ifm-color-primary);
+}
+
+.markdown a:hover,
+[data-theme='dark'] .markdown a:hover {
+  color: var(--ifm-color-primary-darker);
+  text-decoration: underline;
+}
+
+/* Hyperlink colors */
+.markdown a {
+  color: #f26d00;
+}
+
+.markdown a:hover {
+  color: #62a7bd;
+  text-decoration: none;
+}
+
+/* Hyperlink colors in dark mode */
+[data-theme='dark'] .markdown a {
+  color: #ff8433;
+}
+
+[data-theme='dark'] .markdown a:hover {
   color: #89ddff;
 }
 
@@ -116,25 +168,6 @@
 /* Markdown content styles */
 .markdown p > img {
   width: 100%;
-}
-
-/* Hyperlink colors */
-.markdown a {
-  color: #f26d00;
-}
-
-.markdown a:hover {
-  color: #62a7bd;
-  text-decoration: none;
-}
-
-/* Hyperlink colors in dark mode */
-[data-theme='dark'] .markdown a {
-  color: #ff8433;
-}
-
-[data-theme='dark'] .markdown a:hover {
-  color: #89ddff;
 }
 
 /* Custom bullet list style */
@@ -249,7 +282,7 @@
 
 /* Sidebar */
 .menu__link {
-  font-family: 'Lato', var(--ifm-font-family-base);
+  font-family: var(--ifm-font-family-base);
   border-radius: 0;
   padding-top: 6px;
   padding-bottom: 6px;
@@ -337,34 +370,6 @@
   background-size: contain;
 }
 
-/* Footer */
-footer.footer {
-  background-image: url('/img/footer.svg');
-  background-repeat: no-repeat;
-  background-position: top left;
-  background-size: cover;
-  border-top: 1px solid #aecee5;
-}
-
-[data-theme='dark'] footer.footer {
-  background-image: none;
-  background-color: var(--ifm-background-color);
-  border-top-color: rgba(184, 221, 254, 0.25);
-}
-
-.footer__title {
-  color: #223288;
-}
-
-.footer__link-item:hover {
-  color: inherit;
-}
-
-/* Search */
-.navbar__search {
-  width: 100%;
-}
-
 /* Responsive */
 @media (max-width: 996px) {
   .markdown h1 {
@@ -383,36 +388,6 @@ footer.footer {
   }
 }
 
-
-/* ---------- Whitestack brand: navy bars, orange accent, neutral grays ---------- */
-:root {
-  --ifm-color-primary: #c2541a;
-  --ifm-color-primary-dark: #af4c17;
-  --ifm-color-primary-darker: #a54916;
-  --ifm-color-primary-darkest: #873b12;
-  --ifm-color-primary-light: #d35c1d;
-  --ifm-color-primary-lighter: #d9662a;
-  --ifm-color-primary-lightest: #e07f4c;
-  --ifm-navbar-background-color: #002263;
-  --ifm-navbar-link-color: #ffffff;
-  --ifm-navbar-link-hover-color: #ec7a3c;
-  --ifm-menu-color: #141419;
-  --ifm-menu-color-active: #c2541a;
-  --ifm-menu-color-background-active: #f3f4f6;
-  --ifm-menu-color-background-hover: #f3f4f6;
-  --ifm-background-surface-color: #f3f4f6;
-  --ifm-footer-background-color: #002263;
-}
-
-[data-theme='dark'] {
-  --ifm-color-primary: #ec7a3c;
-  --ifm-menu-color: #e3e3e3;
-  --ifm-menu-color-active: #ec7a3c;
-  --ifm-menu-color-background-active: #1f2230;
-  --ifm-menu-color-background-hover: #1f2230;
-  --ifm-background-surface-color: #1f2230;
-}
-
 /* The sidebar used the navbar color as background: keep it neutral now */
 .theme-doc-sidebar-container {
   background-color: var(--ifm-background-color);
@@ -420,43 +395,4 @@ footer.footer {
 
 .navbar-github::before {
   filter: brightness(0) invert(1);
-}
-
-footer.footer,
-[data-theme='dark'] footer.footer {
-  background-image: none;
-  background-color: #002263;
-  border-top: 0;
-}
-
-.footer__title,
-.footer__copyright {
-  color: #ffffff;
-}
-
-/* Neutral headings and orange links (no blue text) */
-.markdown h1,
-.markdown h2 {
-  color: var(--ifm-heading-color);
-}
-
-[data-theme='dark'] .markdown h1,
-[data-theme='dark'] .markdown h2 {
-  color: #ffffff;
-}
-
-.markdown a,
-.markdown .admonition a {
-  color: var(--ifm-color-primary);
-}
-
-.markdown a:hover,
-[data-theme='dark'] .markdown a:hover {
-  color: var(--ifm-color-primary-darker);
-  text-decoration: underline;
-}
-
-.navbar__items--right svg,
-.navbar .clean-btn {
-  color: #ffffff;
 }
